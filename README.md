@@ -142,7 +142,7 @@ The system may recommend careers such as:
 **Meristan Jaffray F**
 
 AI & IoT Developer
-Passionate about building intelligent systems for education and career guidance.
+Passionate about building intelligent systems for education and career guidance
 
 ---
 
