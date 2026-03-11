@@ -1,0 +1,1 @@
+joblib.dump(model, 'models/career_model.pkl')
